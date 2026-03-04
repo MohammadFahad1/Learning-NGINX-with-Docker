@@ -1,0 +1,8 @@
+# Build image from Dockerfile:-
+docker build -t first_django_app:1.0 .
+
+# Run container on port 3000 from image exposed on port 8000:-
+docker run -p 3000:8000 first_django_app:1.0
+
+# Run docker-compose:-
+docker-compose up --build --d

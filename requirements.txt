@@ -1,0 +1,9 @@
+Django
+djangorestframework
+psycopg2-binary
+Pillow
+djangorestframework-simplejwt
+djoser
+redis
+celery
+gunicorn
