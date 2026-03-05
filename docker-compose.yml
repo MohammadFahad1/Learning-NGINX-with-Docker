@@ -22,3 +22,9 @@ services:
     ports:
       - "3003:8000"
 
+  nginx:
+    image: nginx
+    environment:
+      - APP_NAME=NGINX
+    ports:
+      - "8000:8000"
